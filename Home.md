@@ -45,7 +45,7 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
     print first_name +" " + last_name 
 ```
 
- *Check variable type*
+ ***Check variable type***
 ` type(variable name) `
 
 
