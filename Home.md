@@ -3,7 +3,7 @@ Welcome to the Python_tutorial wiki!
 ## 1. Introduction
 **How to execute a simple python command?**
 
-Open your terminal and type python, it provides an interactive python environment. Start typing whatever you are familiar with. As an example, type `print "Hello World"`. And this command work if you have python version `< 3`. For python version `>= 3`, you have to include parenthesis, such as, `python ("Hello World")`. 
+Open your terminal and type python, it provides an interactive python environment. Start typing whatever you are familiar with. As an example, type `print "Hello World"`. And this command work if you have python version `< 3`. For python version `>= 3`, you have to include parenthesis, such as, `python ("Hello World")`. Caveat: this tutorial will follow the syntax for python version `2.7`. 
 
 **Python from Anaconda**
 
@@ -19,6 +19,22 @@ It is worthwhile to read the major difference of python with other programming l
 * https://www.geeksforgeeks.org/difference-between-c-and-python/
 * https://www.python.org/doc/essays/comparisons/
 
+The main difference can also be seen in the variables definition. As an example, for `c++`, the variables required to define before it's implementation. On the other hand, in python, it is not necessary to define variables beforehand. 
+
+In python mostly there are two types of numerical variables, *int* and *float*. They are defined as,
+
+` 
+  # integer
+  a = 8
+  print a
+
+  # float
+  b = 8.7
+  print b
+  # different way float definition
+  c = (float) 9
+  print c
+` 
 
 
 
