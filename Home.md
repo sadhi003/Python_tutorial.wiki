@@ -24,7 +24,7 @@ The main difference can also be seen in the variables definition. As an example,
 In python mostly there are two types of numerical variables, *int* and *float*. They are defined as,
 
 ` 
-  # integer
+  <!--- integer -->
   a = 8
   print a
 
