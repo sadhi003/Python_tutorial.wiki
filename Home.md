@@ -13,5 +13,24 @@ After an installation of anaconda, `conda` environment is accessible. Future par
 
  
 
-2. Variables and Types.
+## 2. Variables and Types.
+### It is worthwhile to read about the major difference of python with other programming language. Below links provide some ideas about this.
+* (https://www.educba.com/python-vs-c-plus-plus/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 3. Collection
