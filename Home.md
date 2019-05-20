@@ -38,6 +38,12 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
 ```
 
 ### String
+   String variables are defined using single quote or double quote, such as,
+  ```
+    first_name = 'jack'
+    last_name = "rancher"
+    print first_name +" " + last_name 
+```
 
 
 
