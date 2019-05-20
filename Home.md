@@ -58,4 +58,4 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
 
 
 
-3. Collection
+#3. Collection
