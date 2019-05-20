@@ -21,6 +21,7 @@ It is worthwhile to read the major difference of python with other programming l
 
 The main difference can also be seen in the variables definition. As an example, for `c++`, the variables required to define before it's implementation. On the other hand, in python, it is not necessary to define variables beforehand. 
 
+### Numeric
 In python mostly there are two types of numerical variables, *int* and *float*. They are defined as,
 
 ``` 
@@ -36,6 +37,7 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
   print c
 ```
 
+### String
 
 
 
