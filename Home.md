@@ -51,7 +51,7 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
 
 ## Control Structure
 
-Iteration in python can be done with several options, such as `for`, `while`. A `for` loop can be used to iterate over `list` or `dictionary` (these are python data structure; more details will be included later). In contrast to other programming language, such as `c++`, a `for` loop does not require the initialization of a variable where a variable i is incremented on each iteration. In contrary, the looping in python act as `for-each`. For example,
+Iteration in python can be done with several options, such as `for`, `while`. A `for` loop can be used to iterate over `list` or `dictionary` (these are python data structure; more details will be included later). In contrast to other programming language, such as `c++`, a `for` loop does not require the initialization of a variable. A variable *i* is initialized and incremented in `c++` but the looping in python act as `for-each`, no need to any initialization and incrementation. For example,
 
 ```
 # ex:1, for loop
@@ -64,7 +64,7 @@ roll_no= [7,9,13,45,34]
 for ii in range(len(roll_no)):
      print roll_no[ii]
 
-*range: is a python function, that acts as (a,b,1). Take values from a to b with increment 1.* 
+"** range **: is a python function, that acts as (a,b,1). Take values from a to b with increment 1. "
 ``` 
 
 
