@@ -49,7 +49,10 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
 ` type(variable name) `
 
 
-## 3. Control Structure
+## 3. Basic Operator
+
+
+## 4. Control Structure
 
 ### Iteration with Loop
 Iteration in python can be done with several options, such as `for`, `while`. A `for` loop can be used to iterate over `list` or `dictionary` (these are python data structure; more details will be included later). In contrast to other programming language, such as `c++`, a `for` loop does not require the initialization of a variable. A variable *i* is initialized and incremented in `c++` but the looping in python act as `for-each`, no need to any initialization and incrementation. For example,
@@ -74,7 +77,7 @@ A `while` loop
 ### Conditional Statement
 
 
-## 3. Function
+## 5. Function
 
 
 
