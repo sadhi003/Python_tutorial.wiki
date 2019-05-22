@@ -50,7 +50,31 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
 
 
 ## 3. Basic Operator
+Just like other programming language, `python` use same athematic operators such as `+`,`-`,`*`,`/`, `%`, `**`. Some of these act over numeric variable, some act over both numeric and string, and some act on both string and numeric together. 
 
+```
+# Try this out
+
+sum_mul = 1+9*15/3
+
+# module
+remainder = 17%2
+print (remainder)
+
+# string with numeric, try and find error. 
+print ("my name is " + "jack")
+print ("Jack is " + 12 + "years old.")
+print ("Jack"*3)
+print (3**5)
+print ("Jack age is " + "12 years.")
+
+
+```
+`%` operator can be use as formatting operator in the string. For example,
+```
+TH1F *h = new TH1F("h","histogram of energy higher than %d energy" %(3.5), 100, 2, 5)
+
+```
 
 ## 4. Control Structure
 
