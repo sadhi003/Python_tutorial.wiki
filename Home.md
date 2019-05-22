@@ -72,7 +72,23 @@ print ("Jack age is " + "12 years.")
 ```
 `%` operator can be use as formatting operator in the string. For example,
 ```
-TH1F *h = new TH1F("h","histogram of energy higher than %d energy" %(3.5), 100, 2, 5)
+TH1F *h = new TH1F("h","histogram of energy higher than %f energy" %(3.5), 100, 2, 5)
+
+# add multiple variable
+
+e1 = 3
+e2 = 5
+TH1F *h = new TH1F("h","histogram of energy between %d and %d" %(e1,e2), 100, 2, 5)
+
+# add name of histogram in string
+name = histogram
+e1 = 3
+e2 = 5
+TH1F *h = new TH1F("h","%s of energy between %d and %d" %(name,e1,e2), 100, 2, 5)
+
+%f -> floating point numbers
+%d -> integers
+%s -> String or any object with a string representation
 
 ```
 
