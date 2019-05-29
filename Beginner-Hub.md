@@ -122,7 +122,22 @@ while (j < 10):
 
 
 ### Conditional Statement
+Conditional statement mostly use boolean login, `true` or `false` to help guide our decision process. The statement are structure using comparison operators like, `>`, `<`, `>=`, `<=`, `==`. And the conditional statement in control flow is accomplished using keywords such as `if`, `elif`, `else` in python. How to use these, presented in the following examples.
 
+```
+num = 5
+
+if num<5:
+   print "the number is smaller than 5"
+elif num == 5:   # elif is short for else if, that is used in `c++`
+   print "the number is equal to 5."
+else:
+   print "the number is greater than 5"
+
+# if statement are more than two use `elif`, rather in general use `if` and `else`. 
+
+
+``` 
 
 ## 5. Function
 
