@@ -111,7 +111,14 @@ for ii in range(len(roll_no)):
 "** range **: is a python function, that acts as (a,b,1). Take values from a to b with increment 1. "
 ``` 
 
-A `while` loop 
+A `while` loop is another way to iterate in python. 
+```
+# example
+j = 0
+while (j < 10):
+    print j
+    j += 1 # increment is very important in while loop. Without this it will run forever.
+``` 
 
 
 ### Conditional Statement
