@@ -140,9 +140,20 @@ else:
 ``` 
 
 ## 5. Function
+Writing a function in python requires a declaration as `def`, that take one or more arguments and a `return`, that returns one or more values. Not like in other programming language, in python it is not necessary to provide data type of the return values. 
+
+```
+def name(first, last):
+   return (first + last)
+
+print name("Johnny", " Wright")
+
+def twoNumber(a,b):
+    return a,b
+print twoNumber(5,6)
 
 
-
+```
 ## 4. Class
 
 
