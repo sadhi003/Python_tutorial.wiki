@@ -151,7 +151,7 @@ else:
    print ("false statement")
 
 ```
-** Be careful python is case sensitive programming language as like `c++` or `java` **
+**Be careful python is case sensitive programming language as like `c++` or `java`**
 
 
 
