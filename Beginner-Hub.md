@@ -206,35 +206,55 @@ for item in dataList:
 
 dataList[1:4], this gives all items from index 1 to 3 excluding 4. 
 
+# range
+list(range(4))
+list(range(5,20))
+
+list(range(0,35,5))
+
 ```
 
 Beside these there are other methods that list also supports. Such as,
-
 ```
-
 append, insert, pop, sort, reverse, del, index, count, remove
-
 ``` 
 
+### Strings
+Strings are collection of characters. In python string are assigned using quotation mark (either double or single). 
 
+``` 
+my_string = "MyName"
 
-
-
-
-
+print (my_string[2])
 
 ```
+
+Since string is a sequence of character, all the basic method that used for list can also be applied to this. 
+
+``` 
+print len(my_string)
+```
+Some other important method acts on strings are,
+
+```
+split, upper, lower, find
+
+# some application 
+
+my_statement = " I am proud to be a "
+
+my_statement = my_statement.split(); if we are not giving splitting point, the method split from space. 
+print (len(my_statement))
+```
+
+Strings are similar in some sense with list, but the main difference is, these are immutable while list are mutable. Mutable means, any item of list can be changed while processing. But in string we can not do that. That's why method like append can not be used.  
+
+
+## Tuple
+
+
+
   
 
-
-
-
-
-
-
-
-
-
 ## 5. Class
-
  
