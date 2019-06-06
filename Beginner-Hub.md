@@ -171,11 +171,70 @@ print twoNumber(5,6)
 
 
 ```
-## 4. Class
+
+### Lambda function
 
 
-## 5. Collection
+
+## 4. Collection
+
+In python there a number of powerful built-in collection classes. Some of those are ordered such as List, tuple and strings. Whereas some are unordered such as sets and dictionaries. 
 
 
+### List
+In python list are written as square brackets `[]`. All the items within list are delimited with commas. For python, list can be created using any data type together or separately. For example, a python list is `[4, 5.5, True, "jack"]`, is possible. Some basic operation that can be done in python are listed below.
+
+```
+dataList = ["jack", "freezy", "romeo", 6.5, 5.2, 6, True, False, True] 
+# indexing 
+dataList[3] 
+
+# concatenate
+
+list1 = ["jack", "freezy", "romeo"]
+list2 = [6.5, 5.2, 6, True, False, True] 
+dataList = list1 + list2
+
+# length
+len(dataList)
+
+# looping
+for item in dataList:
+    print item
+
+# slicing
+
+dataList[1:4], this gives all items from index 1 to 3 excluding 4. 
+
+```
+
+Beside these there are other methods that list also supports. Such as,
+
+```
+
+append, insert, pop, sort, reverse, del, index, count, remove
+
+``` 
+
+
+
+
+
+
+
+
+```
+  
+
+
+
+
+
+
+
+
+
+
+## 5. Class
 
  
