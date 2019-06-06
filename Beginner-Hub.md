@@ -50,7 +50,7 @@ In python mostly there are two types of numerical variables, *int* and *float*. 
 
 
 ## 3. Basic Operator
-Just like other programming language, `python` use same athematic operators such as `+`,`-`,`*`,`/`, `%`, `**`. Some of these act over numeric variable, some act over both numeric and string, and some act on both string and numeric together. 
+Just like other programming language, `python` use same athematic operators such as `+`,`-`,`*`,`/`, `%`, `**`, `//`. Some of these act over numeric variable, some act over both numeric and string, and some act on both string and numeric together. 
 
 ```
 # Try this out
@@ -68,7 +68,9 @@ print ("Jack"*3)
 print (3**5)
 print ("Jack age is " + "12 years.")
 
+# integer division; gives integer only by truncating the remainder part
 
+print ("integer is ", 5//2)
 ```
 `%` operator can be use as formatting operator in the string. For example,
 ```
@@ -138,6 +140,21 @@ else:
 
 
 ``` 
+Boolean data type in python are `True` and `False`. Boolean data type comes with boolean operator(logical), `or`, `and`, `not` in addition to relational operator (above).
+
+```
+name = false
+
+if (name is True):
+    print ("true statement")
+else:
+   print ("false statement")
+
+```
+** Be careful python is case sensitive programming language as like `c++` or `java` **
+
+
+
 
 ## 5. Function
 Writing a function in python requires a declaration as `def`, that take one or more arguments and a `return`, that returns one or more values. Not like in other programming language, in python it is not necessary to provide data type of the return values. 
