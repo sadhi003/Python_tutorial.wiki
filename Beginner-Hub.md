@@ -173,6 +173,34 @@ print twoNumber(5,6)
 ```
 
 ### Lambda function
+Lambda function is often called anonymous function, because this function are defined without any name of the function. The general syntax of lambda function is
+
+```
+lambda argument: expression
+
+```
+Lambda function can have any number of arguments, but it should have only one expression. An example of lambda function,
+
+```
+square = lambda x: x*x
+
+print (square(7))
+
+```
+In python lambda function are used when we need function for short period of time. For instance, lambda function are used to pass argument to the function. Lets implement this statement. 
+
+```
+def functionTest(y):
+    return (lambda x: x*y)
+
+result = function(4)
+
+print (result(3))
+
+```
+
+
+
 
 
 
