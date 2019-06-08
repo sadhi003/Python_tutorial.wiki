@@ -304,8 +304,37 @@ print (my_tuple4[-1][0])
 Possible function that is applicable for tuple as of list are `count`, `find`. At the end, the question is why tuple, since we have list? The greater strength of tuple is immutable. Think how you can explain advantages of tuple over list, based on this property. 
 
 
+### Dictionary 
 
-  
+As naming, the python dictionary is arrange in the key, value structure. Where a unique key could have same or different values. The key must be immutable datatype whereas value does not care. Example of definition,
+
+```
+my_dict = {key: value}
+
+# with data 
+my_dict1 = {'ram':2, 'shyam':3}
+# another initialization
+my_dict2 = dict([(2,"hero"), (3,6)])
+# how to get value; require key
+
+print (my_dict1['ram'])  
+print (my_dict1.get('ram'))
+
+# want to add element in previously existed dictionary
+
+my_dict1['hari'] = 4
+
+# lets do a for looping to create dictionary
+
+my_dict3 = {}
+
+for ii in range(2,12,2): 
+    my_dict3[ii]=ii*ii
+
+```
+
+
+### Set
 
 ## 5. Class
  
