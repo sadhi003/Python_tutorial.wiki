@@ -279,6 +279,29 @@ Strings are similar in some sense with list, but the main difference is, these a
 
 
 ## Tuple
+In python tuple is similar to list, the only difference is tuple are immutable, while list are mutable. In general, the tuples are created using parenthesis `( )`, where the elements in it are separated by commas. The following examples shows other possible representation of tuples. 
+
+```
+
+my_tuple1 = (3, "double", 8.5, "wrong")
+
+#packing method
+my_tuple2 = "right", 3, 6.7, "?"
+ 
+#unpack
+a , b ,c, d = my_tuple2
+
+# single element
+my_tuple3 = (4,)
+
+# more definition 
+my_tuple4 = ([1,2,3], "crazy",("nuts", 3, 5.6))
+# indexing +ve and -ve
+print (my_tuple4[0][1])
+print (my_tuple4[-1][0])
+```
+
+Possible function that is applicable for tuple as of list are `count`, `find`. At the end, the question is why tuple, since we have list? The greater strength of tuple is immutable. Think how you can explain advantages of tuple over list, based on this property. 
 
 
 
