@@ -278,6 +278,40 @@ print (len(my_statement))
 Strings are similar in some sense with list, but the main difference is, these are immutable while list are mutable. Mutable means, any item of list can be changed while processing. But in string we can not do that. That's why method like append can not be used.  
 
 
+## Array
+
+Do we have array in python? The answer is yes, and the initialization of array in python require to be declared. For example,
+
+```
+from numpy import array
+a = [1,2,5,8] # list
+b = array(a) # array
+```
+So, in contrast to `list` which came out of nowhere in python (inbuilt method), `array` need to be called from package named `numpy`. Here are some similarity and difference between `list` and `array`.
+Similarity;
+
+* Data stored in the similar way within square bracket, and the iteration process is same. 
+* Indexing is similar as well as slicing. 
+* Both data types are mutable. 
+
+Difference;
+
+* Array stored data in more compact way than list. 
+* I would say the main difference is, in array we can use athematic operation but not in list. For example,
+
+```
+# Try It Yourself
+a = [2,4,6]
+b = array(a)
+
+print (b/2)
+print (a/2)
+
+``` 
+The output of array is another array with divided result whereas list spit out an error. In more detail, we will cover during the numpy discussion.  
+
+
+
 ## Tuple
 In python tuple is similar to list, the only difference is tuple are immutable, while list are mutable. In general, the tuples are created using parenthesis `( )`, where the elements in it are separated by commas. The following examples shows other possible representation of tuples. 
 
