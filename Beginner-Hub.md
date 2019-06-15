@@ -370,5 +370,23 @@ for ii in range(2,12,2):
 
 ### Set
 
+A set is a data type for mutable unordered collections of unique elements. One application of a set is to quickly remove duplicates from a list. For example, 
+
+```
+list1 = [1,7,3,2,4,2,9,2]
+print (set(list1))
+```
+
+As like list, new element can be added to list, but the method is not append but is `add`. 
+```
+list1.add(99)
+```
+Since set is mutable, we can use `pop` method. Due to unordered structure of set, `pop` gives a random value rather than the last item as in the case of list. 
+
+Set can be used to operate the mathematical operation done such as union, intersection and so on. 
+
+
+
+
 ## 5. Class
  
