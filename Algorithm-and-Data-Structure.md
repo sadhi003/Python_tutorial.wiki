@@ -6,7 +6,9 @@ In programming, the abstract data type is kind of shell that programmer interact
 
 ## What is information hiding?
 
-
-
+## What is object oriented programming?
+ 
+## What is dangling pointer?
+A variable that refers to memory that has been freed is called a dangling pointer.
 
 
