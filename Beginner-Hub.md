@@ -358,6 +358,9 @@ print (my_dict1.get('ram'))
 
 my_dict1['hari'] = 4
 
+# another way to look the key in dictionary is get function
+my_dict1.get('hari')
+
 # lets do a for looping to create dictionary
 
 my_dict3 = {}
@@ -366,6 +369,26 @@ for ii in range(2,12,2):
     my_dict3[ii]=ii*ii
 
 ```
+
+Lets make more complicated dictionary
+
+``` 
+animal = {'dog':
+              {'type':'pet','leg':4,'size':'middle'},
+           'frog':
+              {'type':'amphi','leg':4,'size':'small'},
+            'bird':
+              {'type':'fly','leg':2,'size':'small'}}
+
+print (animal['dog'][1])
+
+# add another property in dictionary
+animal['dog']['height']='medium'
+animal['bird']['height']='tiny'
+
+```
+
+             
 
 
 ### Set
