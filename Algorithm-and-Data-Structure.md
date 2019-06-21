@@ -11,4 +11,13 @@ In programming, the abstract data type is kind of shell that programmer interact
 ## What is dangling pointer?
 A variable that refers to memory that has been freed is called a dangling pointer.
 
+## How Python implement Garbage Collection?
+If you are using CPython, then there are two aspects of garbage collections;
+* Reference counting 
+* Generational garbage collection 
+
+`Note: check which python is running
+python -c 'import platform; print(platform.python_implementation())'`
+
+
 
