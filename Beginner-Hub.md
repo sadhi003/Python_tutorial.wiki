@@ -412,4 +412,27 @@ Set can be used to operate the mathematical operation done such as union, inters
 
 
 ## 5. Class
+
+
+## 6. Miscellaneous
+### List Comprehension
+Previous we discussed in more details about the list and its functionality. In this subsection, we will cover very briefly about what is the list comprehension and how to handle. The list comprehension in python is referred to making a list out of another list by writing a concise form of script. For example;
+
+```
+# I have a list of my expenses of last month, and I want expenses greater than 100 /day. 
+expenses = [34,67,127,98,101,79]
+new_list = []
+for item in expenses:
+    if (item > 100):
+        new_list.append(item)
+
+# now in concise form
+
+new_list = [item for item in expenses if item > 100]
+
+Awesome!!
+
+```
+      
+
  
