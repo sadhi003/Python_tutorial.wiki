@@ -20,10 +20,12 @@ After executing this command, the Notebook dashboard will shows up in the web br
 These parts we will practice in the class.
 * Open new notebook.
 On right side of dashboard, you can see New tab, hit downarrow and choose python version to open empty one.
-* 
+* Edit file name, start typing python command in the cell.
+* Run using play Botton or look for drop down arrow in the cell tab (multiple run tab is available).
+* Investigate other tab as well such as insert, kernel, 
 
 
-
+.
 
 ## 2. Numpy
 
