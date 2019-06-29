@@ -4,7 +4,7 @@ Jupyter notebook is an interactive web application allows to edit code, write eq
 
 ### Installation
 ```
-pip install jupyter notebook
+pip3 install jupyter
 
 ```
 
@@ -14,7 +14,13 @@ Type the following command.
 jupyter notebook
 ```
 
+After executing this command, the Notebook dashboard will shows up in the web browser with localhost as `http://localhost:8888/tree`, which is designed to manage all the notebook you have. The notebook is launched using python local server in the web browser which makes this app platform independent.  
+
 ### What can you do in the Jupyter interactive framework?
+These parts we will practice in the class.
+* Open new notebook.
+On right side of dashboard, you can see New tab, hit downarrow and choose python version to open empty one.
+* 
 
 
 
