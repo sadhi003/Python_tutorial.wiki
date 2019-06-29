@@ -22,8 +22,11 @@ These parts we will practice in the class.
 On right side of dashboard, you can see New tab, hit downarrow and choose python version to open empty one.
 * Edit file name, start typing python command in the cell.
 * Run using play Botton or look for drop down arrow in the cell tab (multiple run tab is available).
-* Investigate other tab as well such as insert, kernel, 
-
+* Investigate other tab such as insert, kernel, view etc. 
+* Shell command can be executes using exclamation mark `!`. 
+* Bash style coding is possible with `$`. 
+* Magic commands are available in IPython. To see list of magic command in the terminal type `%lsmagic`.  
+  
 
 .
 
