@@ -433,6 +433,11 @@ new_list = [item for item in expenses if item > 100]
 Awesome!!
 
 ```
-      
+
+### How to access builtin function?
+ 
+```
+dir(__builtins__)
+```      
 
  
