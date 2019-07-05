@@ -411,7 +411,28 @@ Set can be used to operate the mathematical operation done such as union, inters
 
 
 
-## 5. Class
+## 5. Input/Output python File
+To read and write a file, python has a builtin function `open()`, which returns a file object as,
+
+```
+file_object = open("fileName.txt")
+
+```
+We can specify the mode to open a file. For example if we want to read a text file, give `r` as an argument in the `open` function. So what are the different modes?
+
+* r -> read
+* w -> write 
+* a -> append
+* x -> open a file with exclusive creation, means if file already exist, the opening process will fail.
+* t -> open in text mode (default)
+* b -> open in binary mode
+* + -> open a file for updating.
+
+
+
+
+
+
 
 
 ## 6. Miscellaneous
@@ -528,6 +549,5 @@ print (score_1,"\t", score_2)
 ```
 
 It shows the changes is not reflecting in the original list, this is because two list have different pointers. But if we change an element, the individual elements on the copied list has same reference as of original list.
-
 
 
