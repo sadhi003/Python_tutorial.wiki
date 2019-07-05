@@ -440,4 +440,94 @@ Awesome!!
 dir(__builtins__)
 ```      
 
- 
+### How to make Copies of data types in python?
+
+In python, the compound data types such as list, dictionary or tuple are copied in three difference ways. By assignment, using deep copy and using shallow copy. In this section, I will cover explanation of these method using an example. These copying process follow what `c++` has pass by value or pass by reference. 
+
+Assigning a different name to the preexisting list does not make a copy rather makes two variables point to a list in the memory. 
+
+``` 
+# example of assignment method for copying
+score_1 = [32,45,65,89]
+score_2 = score_1
+
+print (score_1, "\t", id(score_1))
+print (score_2,"\t",id(score_1))
+
+score_1.append(88)
+print (score_1)
+print (score_2)
+
+```
+
+A deep copy makes a new and separate copy of an entire object or list with its own unique memory address. This means any change in the original one does not reflect to its copy. The deep copy is done by recursively copying the element to the new list from original list.
+
+
+A shallow copy makes new address by copying the address of original one rather than copying all the element in the from the original list. This means, when we change some items in the original one, the change reflect to the copied list as well. Both the copy and the original list are dependent of each other. This is similar what we do in `c++`, pass by references.  
+
+
+```
+# example for deep copy
+import copy
+score_1 = [33, 67, 54, 87]
+score_2 = copy.deepcopy(score_1)
+print (score_1, "\t", id(score_1))
+print (score_2,"\t", id(score_2))
+
+# shallow copy
+score_1 = [33, 67, 54, 87]
+score_2 = copy.copy(score_1)
+
+print (score_1, "\t", id(score_1))
+print (score_2,"\t", id(score_2))
+
+# difference
+
+score_1 = [33, 67, 54, 87]
+score_2 = copy.deepcopy(score_1)
+score_1[1] = 45
+print (score_1, "\t", id(score_1))
+print (score_2,"\t", id(score_2))
+
+# shallow copy
+score_1 = [33, 67, 54, 87]
+score_2 = copy.copy(score_1)
+
+score_1[1] = 45
+
+print (score_1, "\t", id(score_1))
+print (score_2,"\t", id(score_2))
+
+```
+
+#### Different way to make shallow copy in python?
+
+The shallow copy can also be done for list as,
+
+```
+score_1 = [33, 67, 54, 87]
+score_2 = score_1[:]
+```
+In common language, the shallow copy is the process of making new object of compound data type and inserting the reference of the original data members into it. One caveat about shallow copy can be seen in the following example.
+
+``` 
+# make shallow copy and append element in it
+score_1 = [33, 67, 54, 87]
+score_2 = score_1[:]
+
+score_2.append(56)
+
+print (score_1,"\t", score_2)
+
+score_1 = [33, 67, 54, 87]
+score_2 = score_1[:]
+
+score_2[0] = 22
+
+print (score_1,"\t", score_2)
+```
+
+It shows the changes is not reflecting in the original list, this is because two list have different pointers. But if we change an element, the individual elements on the copied list has same reference as of original list.
+
+
+
