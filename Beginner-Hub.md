@@ -428,6 +428,23 @@ We can specify the mode to open a file. For example if we want to read a text fi
 * b -> open in binary mode
 * + -> open a file for updating.
 
+Sometimes encoding is necessary to open text files, that need to provide as an argument in the open function as,
+```
+file = open("fileName.txt",'r', encoding= 'utf-8')
+```
+
+After file is opened and everything has been completed, don't forget to close file in order to free the memory. File closing is done as `file.close()`. 
+The safest way to open file is using `with` command. 
+
+```
+with open("fileName.txt",'r',enconding='utf-8') as file:
+      # use file object to perform further operation
+```
+
+### How to write?
+First open file in write mode, `w`, or `a` or `x`. The `w` mode will overwrite the existing file, whereas `a` mode allow us to append line in the existing file. 
+
+
 
 
 
@@ -549,5 +566,4 @@ print (score_1,"\t", score_2)
 ```
 
 It shows the changes is not reflecting in the original list, this is because two list have different pointers. But if we change an element, the individual elements on the copied list has same reference as of original list.
-
 
