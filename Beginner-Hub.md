@@ -204,7 +204,7 @@ print (result(3))
 
 
 
-## 4. Collection
+## 6. Collection
 
 In python there a number of powerful built-in collection classes. Some of those are ordered such as List, tuple and strings. Whereas some are unordered such as sets and dictionaries. 
 
@@ -411,7 +411,7 @@ Set can be used to operate the mathematical operation done such as union, inters
 
 
 
-## 5. Input/Output python File
+## 7. Input/Output python File
 To read and write a file, python has a builtin function `open()`, which returns a file object as,
 
 ```
@@ -457,7 +457,7 @@ with open("writeFile.txt",'w+') as output:
 
 
 
-## 6. Miscellaneous
+## 9. Miscellaneous
 ### List Comprehension
 Previous we discussed in more details about the list and its functionality. In this subsection, we will cover very briefly about what is the list comprehension and how to handle. The list comprehension in python is referred to making a list out of another list by writing a concise form of script. For example;
 
