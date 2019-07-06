@@ -444,6 +444,11 @@ with open("fileName.txt",'r',enconding='utf-8') as file:
 ### How to write?
 First open file in write mode, `w`, or `a` or `x`. The `w` mode will overwrite the existing file, whereas `a` mode allow us to append line in the existing file. 
 
+```
+# also can be done using +, to check if file not exist then creat as
+with open("writeFile.txt",'w+') as output:
+
+```
 
 
 
@@ -567,3 +572,20 @@ print (score_1,"\t", score_2)
 
 It shows the changes is not reflecting in the original list, this is because two list have different pointers. But if we change an element, the individual elements on the copied list has same reference as of original list.
 
+### Python builtin function enumerate?
+If you need index with item while iterating over python data type (list, tuple,string), then enumerate is a good choice. Lets take a look.
+
+```
+fruits = ['orange', 'apple', 'banana', 'mango']
+for ind,fruit in enumerate(fruits):
+     print ("My best fruits ordered as %d is %s" %(ind, fruit))
+
+```
+While enumerate iterates, it starts from 0. In case we want a different starting point, then that should be given in the enumerate function. Such as,
+
+```
+fruits = ['orange', 'apple', 'banana', 'mango']
+for ind,fruit in enumerate(fruits, start=10):
+     print ("My best fruits ordered as %d is %s" %(ind, fruit))
+
+```
