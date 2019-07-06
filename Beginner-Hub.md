@@ -589,3 +589,22 @@ for ind,fruit in enumerate(fruits, start=10):
      print ("My best fruits ordered as %d is %s" %(ind, fruit))
 
 ```
+
+
+### What is meaning of `__name__` = `__main__` in python?
+
+Here `__name__` is simply a builtin variable of python which evaluates the `name` of current modules. In order to run current module, `__name__` variable set the module to the main. One important application of it is seen when the module is imported to another one, then the inside implementation will not be seen while calling that module. Lets make more clear by using an application.
+
+```
+# a module with name hello.py
+def hello(name):
+    print ("Hello ,%s" %name)
+
+if __name__ == '__main__':
+    hello("Jack Rancher")
+
+# now import this module to another one, hello2.py 
+from hello import hello
+hello("Katy Perry")
+```
+While running `hello.py`, it satisfies __name__='__main__', then it gives "Hello  , Jack Rancher". But if we run hello2.py, then it only print "Hello  , Katy Perry". What happen if we do not include __name__='__main__' in the hello.py, run it and give answer. 
