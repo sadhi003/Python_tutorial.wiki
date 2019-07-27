@@ -451,9 +451,43 @@ with open("writeFile.txt",'w+') as output:
 ```
 
 
+## 10. Python: Object Oriented Programming
+
+### What is Class?
+
+Class are blueprint from which object can be made. A class could have multiple object. In python we define class using the syntax `class`. And the objects are creating by calling the class. 
+
+Defining class,
+
+```
+class TH1F:
+    # constructor 
+    def __init__(self, name):  // self, is inbuilt python namespace is needed
+        self.name = name
+    def histogramName(self):
+        return "Histogram name " + self.name
+    
+        
+  
+
+```
+
+**What is Self?**
+Parameter `self` provided in the method is an object, that is used to reference new object of class whenever it create. 
+
+Create an object of the class `TH1F`
+```
+h1 = TH1F("my_mom")
+print (h1.histogramName())
+```
+### How to make public and private data type in python?
+Any variable or datatype define in class without `__` is public. Private datatype includes `__`. Such as,
+
+```
+class BankAccount:
 
 
-
+```
 
 
 
