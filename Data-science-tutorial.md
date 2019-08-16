@@ -1,4 +1,23 @@
 # Data Science Tutorial; Tools
+
+## Version Control
+
+### Git and GitHub
+
+Git and Github is the version control system and platform where software developers like you can work together and maintain complete history of work. Here we are going to discuss about the functionality of git and platform developed based on git; GitHub. 
+
+What are the different functionality you expect when working with another developer. 
+1. Work and share together in same work area.
+2. Does not allow overwriting each other changes.
+3. Maintain history of each changes.
+
+Lets start very basic tutorial on the functionality of GitHub. 
+1. Sign up with your email.
+2. Create first repository.
+
+
+
+
 ## 1. Jupyter Notebook
 Jupyter notebook is an interactive web application allows to edit code, write equations, data visualization and many more. 
 
