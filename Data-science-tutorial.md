@@ -42,9 +42,34 @@ Lets start very basic tutorial on the functionality of GitHub.
   ``` touch .gitignore ```
   ``` touch .DS_Store > .gitignore ```
 * Next step is add your software first using `git add` command
-  ``` git add --all```
+  ``` git add --all``` or single file ``` git add single_file_name ```
 * Let's make history of file by making committing as,
-   ``` git commit -m "first commit ```
+   ``` git commit -m "first commit" ```
+* Before adding file from local repository to Github, let's tell local guy, I have my GitHub account with a repository.
+``` git remote add origin link_of_your_repo ```
+
+* Now send our code to online repository
+
+``` git push -u origin master ```
+
+* Check status on each of these steps using 
+   
+``` git status ```
+
+
+7. Set up your name and email
+``` git config --global user.name 'my name'
+    git config --global user.email ' my email'
+```
+8. If I have problem or I would like to change before pushing and after adding, let's remove with
+'''
+git rm --cached 'file name' 
+```
+ 
+
+
+
+
 
 
 ## 1. Jupyter Notebook
