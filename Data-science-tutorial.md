@@ -14,7 +14,9 @@ What are the different functionality you expect when working with another develo
 Lets start very basic tutorial on the functionality of GitHub. 
 1. Sign up with your email.
 2. Create first repository.
+   Repository is equivalent to folder in your computer, where we keeps our code, the only difference that it is online. 
 
+3. Update your profile.
 
 
 
