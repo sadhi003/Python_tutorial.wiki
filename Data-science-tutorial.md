@@ -13,11 +13,38 @@ What are the different functionality you expect when working with another develo
 
 Lets start very basic tutorial on the functionality of GitHub. 
 1. Sign up with your email.
-2. Create first repository.
+
+2. Update your profile.
+
+3. Create first repository.
    Repository is equivalent to folder in your computer, where we keeps our code, the only difference that it is online. 
+ 
 
-3. Update your profile.
+4. Now create folder (local repository in your computer). 
 
+5. Now time to install git in your computer.
+   Be careful here, the difference between git and GitHub. Git is software and Github is online systems where you can save your software. 
+
+* [installation link](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+* Check in your computer has git installed or not 
+   ```git --version ```
+
+* Type ``` git ``` in the command line, if your git installed properly it should respond you. 
+
+6. How to push your software in the GitHub from local computer.
+
+* Initialize your local repository
+   ``` git init ```
+* Create README.md file
+  ``` echo " # My software " >> README.md ```
+* Create .gitignore file and add what you do not want to upload in the GitHub.
+  ``` touch .gitignore ```
+  ``` touch .DS_Store > .gitignore ```
+* Next step is add your software first using `git add` command
+  ``` git add --all```
+* Let's make history of file by making committing as,
+   ``` git commit -m "first commit ```
 
 
 ## 1. Jupyter Notebook
