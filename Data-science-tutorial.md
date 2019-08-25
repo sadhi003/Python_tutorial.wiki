@@ -49,9 +49,9 @@ Lets start very basic tutorial on the functionality of GitHub.
    ``` git commit -m "first commit" ```
 * Before adding file from local repository to Github, let's tell local guy, I have my GitHub account with a repository.
 ``` 
-# check remote
+* how to check check remote?
 git remote
-# add remote
+* how to add remote?
 git remote add origin link_of_your_repo ```
 
 * Now send our code to online repository
@@ -79,7 +79,7 @@ git rm --cached 'file name'
 
 ``` git pull ```
 
-11. If you do not access to my repository that we want to commit, the send a pull request
+11. If you do not access to my repository that we want to commit, then send a pull request
 
 12. Create another branch, rather than master branch
 
