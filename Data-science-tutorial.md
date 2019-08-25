@@ -87,7 +87,16 @@ git rm --cached 'file name'
     git checkout _name_of_branch 
 ```
 
+### Create branch on existing local repository and add new files on it?
+```
+git branch <branch_name>
+git checkout <branch_name>
+git add <file or repo; u want to add>
+git commit -m "commit"
+git push origin <branch_name>
 
+
+```
 
 ## 1. Jupyter Notebook
 Jupyter notebook is an interactive web application allows to edit code, write equations, data visualization and many more. 
