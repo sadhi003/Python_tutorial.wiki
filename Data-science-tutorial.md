@@ -91,6 +91,7 @@ git rm --cached 'file name'
 ```
 git branch <branch_name>
 git checkout <branch_name>
+git push -u origin <branch_name> . //set upstream 
 git add <file or repo; u want to add>
 git commit -m "commit"
 git push origin <branch_name>
