@@ -52,11 +52,11 @@ Lets start very basic tutorial on the functionality of GitHub.
 * how to check check remote?
 git remote
 * how to add remote?
-git remote add origin link_of_your_repo ```
+git remote add origin link_of_your_repo ```  // origin is alias to link_of_your_repo
 
 * Now send our code to online repository
 
-``` git push -u origin master ```
+``` git push -u origin master ```   // it can be use as,  git push -u <link_of_your_repo> master 
 
 * Check status on each of these steps using 
    
