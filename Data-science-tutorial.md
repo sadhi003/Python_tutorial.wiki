@@ -148,8 +148,36 @@ Lets start this tutorial first by importing package in you pythonic environment,
 ``` 
 import numpy as np
 ```
-Here you are telling python that `np` is the official reference to `numpy` from further on.
+Here you are telling python that `np` is the official reference to `numpy` from further on. 
+
 In the following section I would like to list different functionality and their corresponding command for numpy.
+
+* Lets create numpy array
+```
+list1 = [1,2,6]
+array1 = np.array(list1)
+
+// also create within some number having regular steps
+np.arange(3,27,3)
+```
+
+* Cool stuff on numpy is, this library is very efficient working on matrices. So, each time continue checking the shape of array and which can be done as,
+```
+array1 = [[2,3,5],[4,9,7]]
+np.shape(array1)
+
+```
+This is 2d array.
+* How to change 1d array to 2d or 3d or so on.
+```
+array1 = [2,3,5,4,9,7] // np array
+array1.reshape(2,3)
+np.shape(array1)
+
+```
+
+
+```
 
 
 
