@@ -144,6 +144,18 @@ or in case you do not have conda use pip library
 pip install numpy
 ```
 
+Lets start this tutorial first by importing package in you pythonic environment,
+``` 
+import numpy as np
+```
+Here you are telling python that `np` is the official reference to `numpy` from further on.
+In the following section I would like to list different functionality and their corresponding command for numpy.
+
+
+
+
+
+
 ## 3. Scipy
 
 ## 4. Panda
