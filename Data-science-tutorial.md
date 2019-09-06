@@ -175,11 +175,52 @@ array1.reshape(2,3)
 np.shape(array1)
 
 ```
-
+* Initializing numpy matrix through different ways,
 
 ```
+np.zeros(n,m) // n by m dimensional matrix
+np.eye(n) // identity matrix n dimensional diagonal 
 
+```
+* Matrix multiplication is done using `np.dot` function when two matrices are in multipliable, ie number of first matrix column should be equal to number of rows in the second matrix. 
 
+```
+A = np.eye(3)
+B = np.arange(1,10).reshape(3,3)
+C = np.dot(A,B)
+```
+
+* Make a matrix with random values.
+
+```
+A = np.random.rand(2,3)
+print (A)
+```
+* Appending values in array 
+```
+A = np.array([4,9])
+np.append(A, 2)
+np.append(A, [3,7])
+```
+
+* Another important functionality is broadcasting, which is
+``` 
+A = np.array([2,3,4])
+Add 2 on each
+B = A + 2
+multiply 
+C = A *-1
+```
+
+* Some mathmatical operations
+
+```
+A = np.arange(1,10).reshape(3,3)
+print (A)
+A.sum(axis=0)
+print (A)
+
+```
 
 
 
