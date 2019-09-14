@@ -179,7 +179,7 @@ np.shape(array2)
 * Initializing numpy matrix through different ways,
 
 ```
-np.zeros(n,m) // n by m dimensional matrix
+np.zeros((n,m)) // n by m dimensional matrix
 np.eye(n) // identity matrix n dimensional diagonal 
 
 ```
