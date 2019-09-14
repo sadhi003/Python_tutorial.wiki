@@ -227,6 +227,29 @@ print (A)
 
 ## 3. Scipy
 
+Scientific and technical computing package for python is Scipy. Scipy library offers large number of computing python modules. Those packages includes the functionalities of interpolation, optimization, Fourier transform, linear algebra, 
+statistics, image processing and so on. An example of implementation of integration package is as follow.
+
+``` 
+import scipy.integrate
+
+fun = lambda x: 12*x
+
+result = scipy.integrate.quad(fun, 0, 1)
+print (result)
+```
+* **Optimization and minimization** can be done with
+`from scipy.optimize import minimize`, scipy library. 
+
+Lets follow more explanation in the Notebook.
+
+
+* **Curve fitting**
+
+
+* **Interpolation**
+
+
 ## 4. Panda
 
 ## 5. Matplotlib
