@@ -170,9 +170,10 @@ np.shape(array1)
 This is 2d array.
 * How to change 1d array to 2d or 3d or so on.
 ```
-array1 = [2,3,5,4,9,7] // np array
-array1.reshape(2,3)
-np.shape(array1)
+array1 = [2,3,5,4,9,7] 
+array2 = np.array(array1)
+array2.reshape(2,3)
+np.shape(array2)
 
 ```
 * Initializing numpy matrix through different ways,
