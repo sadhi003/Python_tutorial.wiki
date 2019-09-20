@@ -251,8 +251,38 @@ Lets follow more explanation in the Notebook.
 * **Interpolation**
 
 
-## 4. Panda
+
 
 ## 5. Matplotlib
+
+Start importing `matplotlib` in the python notebook as 
+```
+import matplotlib.pyplot as plt
+```
+
+In further tutorial, start a basic plotting with different functionality as,
+```
+plt.plot([1,2,3,4],[1,4,9,16])
+plt.title("number and square")
+plt.xlabel("number")
+plt.ylabel("square")
+plt.show()
+
+```
+
+Setting any specific size and style of figure can be done with
+```
+plt.figure(figsize=(5,6))
+```
+
+Addition to x and y axis value set third argument as style and color, for example blue and solid circle style is done by,
+```
+plt.plot(x, y , 'bo')
+```
+
+ 
+ 
+
+## 4. Panda
 
 ## 6. Seaborn
