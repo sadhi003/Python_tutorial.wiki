@@ -1,9 +1,9 @@
-# Sequential Query Language
+## Sequential Query Language
 
 Computer Language used to communicate with the database is called SQL. 
 
 
-# Install MySql database server
+### Install MySql database server
 
 1. Open the link below and download mysql server;
 
